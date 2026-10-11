@@ -413,3 +413,390 @@ body {
   object-fit: contain !important;
 }
 
+@media (max-width: 768px) {
+  .work-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .work-gallery .main-work {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .work-gallery img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ===== SHOWREEL MOBILE FINAL FIX ===== */
+@media (max-width: 760px) {
+
+  .showreel-grid {
+    width: 100%;
+    margin: 0;
+    display: block;
+  }
+
+  .showreel-main {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 10px;
+  }
+
+  .showreel-side {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .showreel-sub {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ========================================
+   MOBILE POLISH - FINAL
+======================================== */
+@media (max-width: 760px) {
+
+  /* 전체 좌우 여백 */
+  .works,
+  .about {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  /* 상단 네비 */
+  .nav {
+    height: 64px;
+    padding: 0 20px;
+  }
+
+  .nav nav {
+    gap: 16px;
+  }
+
+  .nav a {
+    font-size: 10px;
+  }
+
+  .brand {
+    max-width: 150px;
+    line-height: 1.25;
+  }
+
+
+  /* WORK 구분선 */
+  .section-head {
+    margin-bottom: 64px;
+  }
+
+
+  /* 프로젝트 번호 + PROJECT */
+  .project-title > div {
+    gap: 12px;
+  }
+
+  .num {
+    margin-top: 5px;
+  }
+
+  /* PROJECT 글자 크기 */
+  .project h2 {
+    font-size: clamp(42px, 13vw, 62px);
+    line-height: .9;
+    letter-spacing: -.055em;
+  }
+
+  /* 작품 설명 */
+  .project-title p {
+    margin-top: 20px;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+
+  /* 프로젝트끼리 간격 */
+  .project {
+    margin-bottom: 110px;
+  }
+
+
+  /* 프로젝트 설명 */
+  .project-note {
+    margin-top: 24px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+
+  /* 메인 쇼릴 */
+  .showreel-grid {
+    width: 100%;
+    margin: 0;
+    display: block;
+  }
+
+  .showreel-main {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 10px;
+  }
+
+  /* 개인작 2개 */
+  .showreel-side {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .showreel-sub {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+
+
+  /* PROJECT 01 개인작 */
+  .project01-media .project-subs {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+  /* PROJECT 02 */
+  .project02-media {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px;
+  }
+
+
+  /* ABOUT */
+  .about h2 {
+    font-size: clamp(46px, 14vw, 68px);
+  }
+
+  .about-grid p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+
+  /* CONTACT */
+  .contact {
+    padding: 80px 20px 30px;
+  }
+
+  .contact a {
+    font-size: clamp(36px, 11vw, 56px);
+    overflow-wrap: anywhere;
+  }
+}
+
+/* ========================================
+   MOBILE FINAL POLISH
+======================================== */
+@media (max-width: 760px) {
+
+  /* ---------- HEADER ---------- */
+
+  .nav {
+    height: 68px;
+    padding: 0 16px;
+    gap: 14px;
+  }
+
+  .brand {
+    white-space: nowrap;
+    max-width: none;
+    flex-shrink: 0;
+    font-size: 11px !important;
+    letter-spacing: .08em !important;
+  }
+
+  .nav nav {
+    gap: 13px;
+    flex-shrink: 0;
+  }
+
+  .nav nav a {
+    font-size: 10px;
+    letter-spacing: .09em;
+  }
+
+
+  /* ---------- HERO ---------- */
+
+  .hero {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(56px, 16vw, 78px);
+    line-height: .86;
+  }
+
+  .hero-intro {
+    margin-top: 40px;
+  }
+
+  .hero .intro {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+
+  /* ---------- WORK ---------- */
+
+  .works {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .section-head {
+    margin-bottom: 55px;
+  }
+
+  .project {
+    margin-bottom: 100px;
+  }
+
+  .project h2 {
+    font-size: clamp(44px, 12vw, 58px);
+    line-height: .92;
+  }
+
+  .project-title p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 22px;
+  }
+
+  /* 프로젝트 설명 한글 */
+  .project-note {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 30px;
+  }
+
+  .project-note p {
+    max-width: 100%;
+  }
+
+  .project-note div {
+    margin-top: 24px;
+  }
+
+
+  /* ---------- MEDIA ---------- */
+
+  .project01-media .project-subs,
+  .project02-media {
+    gap: 8px !important;
+  }
+
+  .showreel-side {
+    gap: 8px;
+  }
+
+
+  /* ---------- ABOUT ---------- */
+
+  .about {
+    padding: 70px 20px;
+  }
+
+  .about .section-head {
+    margin-bottom: 70px;
+  }
+
+  .about h2 {
+    font-size: clamp(48px, 13vw, 64px);
+    line-height: .92;
+  }
+
+  .about-grid p {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+
+  /* SKILLS 대형 글자 너무 커지는 것 방지 */
+  .about h2 + h2,
+  .about .skills-title {
+    font-size: clamp(38px, 10.5vw, 52px);
+    line-height: 1.02;
+    overflow-wrap: normal;
+    word-break: keep-all;
+  }
+
+
+  /* ---------- SKILL TAG ---------- */
+
+  .skills {
+    gap: 8px;
+    margin-top: 36px;
+  }
+
+  .skills span {
+    padding: 10px 15px;
+    font-size: 9px;
+    letter-spacing: .1em;
+  }
+
+
+  /* ---------- CONTACT ---------- */
+
+  .contact {
+    padding: 65px 20px 35px;
+  }
+
+  .contact p {
+    font-size: 10px;
+    letter-spacing: .14em;
+  }
+}
+/* 아주 좁은 모바일 - 헤더 한 줄 유지 */
+@media (max-width: 420px) {
+  .nav {
+    padding-left: 12px;
+    padding-right: 12px;
+    gap: 8px;
+  }
+
+  .brand {
+    white-space: nowrap;
+    font-size: 10px !important;
+    letter-spacing: .04em !important;
+  }
+
+  .nav nav {
+    gap: 10px;
+  }
+
+  .nav nav a {
+    font-size: 9px;
+    letter-spacing: .06em;
+  }
+}
+/* 모바일 한글 본문 줄바꿈 개선 */
+@media (max-width: 760px) {
+
+  .hero .intro {
+    font-size: 14px;
+    line-height: 1.8;
+
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  .project-note,
+  .about-grid p {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+}
