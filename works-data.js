@@ -189,21 +189,21 @@ window.WORK_DETAILS = {
     "duration": "8일",
     "focus": "- 성격을 드러내는 자세\n- 무기에서 느껴지는 무게감",
     "comment": "작업 일자 : 1. 26년 5월",
-    "media": [],
-    "images": [
+    "media": [
       {
-        "src": "assets/references/eunie_1.gif",
+        "src": "assets/media/eunie_1.gif",
         "label": "eunie_1"
       },
       {
-        "src": "assets/references/eunie_2.gif",
+        "src": "assets/media/eunie_2.gif",
         "label": "eunie_2"
       },
       {
-        "src": "assets/references/eunie_3.gif",
+        "src": "assets/media/eunie_3.gif",
         "label": "eunie_3"
       }
     ],
+    "images": [],
     "tags": [
       "sd"
     ]
