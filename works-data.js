@@ -129,7 +129,7 @@ window.WORK_DETAILS = {
       "character"
     ]
   },
-  "project02-g.gif": {
+  "project02-g.mp4": {
     "title": "CZN_캐릭터 포트레이트",
     "thumbnail": "assets/thumbnails/portrait.webp",
     "thumbnailFit": "cover",
@@ -139,19 +139,19 @@ window.WORK_DETAILS = {
     "comment": "작업 일자 : 1. 26년 8월\n                  2. 26년 3월\n                  3. 26년 4월\n                  4. 26년 1월",
     "media": [
       {
-        "src": "assets/media/diana_idle.gif",
+        "src": "assets/media/diana_idle.mp4",
         "label": "diana_idle"
       },
       {
-        "src": "assets/media/diana_touch.gif",
+        "src": "assets/media/diana_touch.mp4",
         "label": "diana_touch"
       },
       {
-        "src": "assets/media/npc.gif",
+        "src": "assets/media/npc.mp4",
         "label": "npc"
       },
       {
-        "src": "assets/media/ruixiang_idle.gif",
+        "src": "assets/media/ruixiang_idle.mp4",
         "label": "ruixiang_idle"
       }
     ],

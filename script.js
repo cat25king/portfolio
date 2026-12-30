@@ -5,7 +5,7 @@ const projects = [
     ['project02-c.gif','전투 캐릭터 모션 02','combat'],
     ['project02-a.gif','캐릭터 모션','character'],
     ['project02-b.gif','전투 캐릭터 모션 01','combat'],
-    ['project02-g.gif','캐릭터 모션','character'],
+    ['project02-g.mp4','캐릭터 모션','character'],
     ['project02-d.gif','SD 캐릭터 모션','sd'],
     ['project02-h.gif','SD 캐릭터 애니메이션','sd'],
     ['project02-i.gif','몬스터 애니메이션','combat'],
