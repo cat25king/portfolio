@@ -85,7 +85,7 @@ window.WORK_DETAILS = {
       "character"
     ]
   },
-  "project02-a.gif": {
+  "project02-a.mp4": {
     "title": "CZN_전투원_올가_UX컷인",
     "thumbnail": "assets/thumbnails/olga.png",
     "thumbnailFit": "contain",
@@ -252,7 +252,7 @@ window.WORK_DETAILS = {
       "monster"
     ]
   },
-  "project02-f.gif": {
+  "project02-f.mp4": {
     "title": "CZN_캐릭터 카드 연출",
     "thumbnail": "assets/thumbnails/card.png",
     "thumbnailFit": "cover",
@@ -262,23 +262,23 @@ window.WORK_DETAILS = {
     "comment": "작업 일자 : 1,2. 26년 4월\n                  3,4,5,6. 25년 11월",
     "media": [
       {
-        "src": "assets/media/tene_card2.gif",
+        "src": "assets/media/card2.mp4",
         "label": "card2"
       },
       {
-        "src": "assets/media/card3.gif",
+        "src": "assets/media/card3.mp4",
         "label": "card3"
       },
       {
-        "src": "assets/media/card4.gif",
+        "src": "assets/media/card4.mp4",
         "label": "card4"
       },
       {
-        "src": "assets/media/card5.gif",
+        "src": "assets/media/card5.mp4",
         "label": "card5"
       },
       {
-        "src": "assets/media/card6.gif",
+        "src": "assets/media/card6.mp4",
         "label": "card6"
       }
     ],

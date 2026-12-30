@@ -3,13 +3,13 @@ const projects = [
   {id:'czn',name:'Chaos Zero Nightmare',company:'SUPERCREATIVE',tools:'Spine 2D',role:'Character · In-game · Monster Animation',description:'캐릭터의 자세와 원화의 매력을 우선으로, 강조할 부분과 자연스러운 반복 동작을 고려하여 제작했습니다.',works:[
     ['project02-e.gif','캐릭터 애니메이션','character'],
     ['project02-c.gif','전투 캐릭터 모션 02','combat'],
-    ['project02-a.gif','캐릭터 모션','character'],
+    ['project02-a.mp4','캐릭터 모션','character'],
     ['project02-b.gif','전투 캐릭터 모션 01','combat'],
     ['project02-g.mp4','캐릭터 모션','character'],
     ['project02-d.gif','SD 캐릭터 모션','sd'],
     ['project02-h.gif','SD 캐릭터 애니메이션','sd'],
     ['project02-i.gif','몬스터 애니메이션','combat'],
-    ['project02-f.gif','캐릭터 연출','combat']
+    ['project02-f.mp4','캐릭터 연출','combat']
   ]},
   {id:'fhc',name:'Full House Casino',company:'ME2ON',tools:'Spine 2D / Unity',role:'2D Animation · Unity Integration · VFX',description:'테마와 원화의 특징을 살리고, 반복 재생되는 동작의 텐션과 최적화를 고려한 게임 연출을 제작했습니다.',works:[
     ['project01-a.mp4','SD 캐릭터 애니메이션','sd'],
